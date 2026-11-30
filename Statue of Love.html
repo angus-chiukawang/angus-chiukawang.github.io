@@ -37,7 +37,52 @@
 					<div id="main">
 						<div class="inner">
 							<h1>Generic Page</h1>
-							<span class="image main"><img src="images/pic13.jpg" alt="" /></span>
+							<span class="image main">
+								<div class="scroll-gallery">
+									<img src="images/edi-statue-final1" alt="">
+									<img src="images/edi-statue-final2" alt="">
+								    <img src="images/edi-statue-progress1" alt="">
+								    <img src="images/edi-statue-progress2" alt="">
+								    <img src="images/edi-statue-progress3" alt="">
+								    <img src="images/edi-statue-progress4" alt="">
+								
+								    <!-- Duplicate the same images for seamless looping -->
+								    <img src="images/edi-statue-final1" alt="">
+									<img src="images/edi-statue-final2" alt="">
+								    <img src="images/edi-statue-progress1" alt="">
+								    <img src="images/edi-statue-progress2" alt="">
+								    <img src="images/edi-statue-progress3" alt="">
+								    <img src="images/edi-statue-progress4" alt="">
+								
+								</div>
+								
+								<style>
+								.scroll-gallery {
+								    display: flex;
+								    gap: 1rem;
+								    overflow: hidden;
+								    width: 100%;
+								    animation: marquee 30s linear infinite;
+								}
+								
+								.scroll-gallery img {
+								    height: 400px;
+								    width: auto;
+								    flex-shrink: 0;
+								    border-radius: 8px;
+								    object-fit: cover;
+								}
+								
+								@keyframes marquee {
+								    0% {
+								        transform: translateX(0);
+								    }
+								    100% {
+								        transform: translateX(-50%);
+								    }
+								}
+								</style>
+								</span>
 							<p>Steel, timber, acrylic<br>April 2025<br>A-Level Design and Technology Coursework</p>
 							<p>A transparent statue seated on an outdoor table. Sunlight passes through the slicied acrylic statue, which has a form of two people hugging each other, symbolic the values of love in humanity. People could put coffee on top of the radial grain circular table, which is supported by hand banded and welded steel rods.</p>
 							<p>his is a commissioned work to celebrate EDI values in school I studied abroad. I believe hugging is an instinctive body language that rooted in humans that commute beyonds words and languages. Therefore, I want to recreate such form as a reminder of love to those walk by it everyday.</p>
